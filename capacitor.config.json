@@ -1,0 +1,16 @@
+{
+  "appId": "com.alhemdani.ahastore",
+  "appName": "AHA Store",
+  "webDir": "www",
+  "server": {
+    "url": "https://ahastore.pages.dev/",
+    "allowNavigation": [
+      "ahastore.pages.dev"
+    ],
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#0b0d13"
+  }
+}
